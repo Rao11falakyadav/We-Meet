@@ -1,9 +1,13 @@
 # We-Meet: Couples Connection App
-
+![We-Meet Banner](./assets/we-meet.png)
 ## Overview
 We-Meet is a comprehensive relationship app designed to help couples strengthen their bond, track their progress, and create meaningful memories together. The app offers a variety of features to enhance communication, celebrate milestones, and add fun to relationships.
 
 ## Features
+| ![](./assets/screenshots/s1.png) | ![](./assets/screenshots/s2.png) | ![](./assets/screenshots/s3.png) |
+| ![](./assets/screenshots/s4.png) | ![](./assets/screenshots/s5.png) | ![](./assets/screenshots/s6.png) |
+| ![](./assets/screenshots/s7.png) | ![](./assets/screenshots/s8.png) | ![](./assets/screenshots/s9.png) |
+| ![](./assets/screenshots/s10.png) |
 
 ### Progress Tracking
 - **Days Together Counter**: Keep track of how long you've been together
@@ -75,3 +79,4 @@ We-Meet is a comprehensive relationship app designed to help couples strengthen 
 - Video diary capabilities
 - Expanded games and activities# we-meet
 # we-meet-app
+# We-Meet
