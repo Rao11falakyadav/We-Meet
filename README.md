@@ -40,38 +40,6 @@ We-Meet is a comprehensive relationship app designed to help couples strengthen 
 ### Music Sharing
 - **Music App Integration**: Share songs with your partner through popular music apps
 
-## Technical Details
-
-### Built With
-- React Native
-- Expo
-- React Navigation
-- React Native Paper (UI components)
-- AsyncStorage for local data persistence
-
-### Project Structure
-- `/src/screens`: Main app screens
-- `/src/components`: Reusable UI components
-- `/src/navigation`: Navigation configuration
-- `/src/context`: App-wide state management
-- `/src/utils`: Helper functions and utilities
-- `/src/services`: External service integrations
-- `/src/hooks`: Custom React hooks
-- `/src/assets`: Images, icons, and other static assets
-
-## Getting Started
-
-### Prerequisites
-- Node.js
-- npm or yarn
-- Expo CLI
-
-### Installation
-1. Clone the repository
-2. Install dependencies: `npm install` or `yarn install`
-3. Start the development server: `npm start` or `yarn start`
-4. Use the Expo Go app on your mobile device or an emulator to run the app
-
 ## Future Enhancements
 - Cloud synchronization for couples to share data across devices
 - Push notifications for reminders and scheduled messages
